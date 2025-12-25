@@ -1,0 +1,111 @@
+* {
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+body {
+margin: 0;
+background: #f2f2f2;
+}
+.header-container {
+background: #111;
+color: white;
+text-align: center;
+padding: 40px 20px;
+}
+.nav-container {
+background: #222;
+position: sticky;
+top: 0;
+}
+.nav-container ul {
+display: flex;
+justify-content: center;
+list-style: none;
+margin: 0;
+padding: 10px;
+}
+.nav-container a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-weight: bold;
+}
+.nav-container a:hover {
+color: #f5c542;
+}
+.content-container {
+display: flex;
+gap: 30px;
+padding: 30px;
+}
+article {
+flex: 3;
+}
+.movie {
+background: white;
+padding: 15px;
+margin-bottom: 50px;
+border-radius: 8px;
+}
+.movie img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+.movie h3 {
+  margin: 10px 0 5px;
+}
+
+}
+.movie p {
+  font-size: 14px;
+  margin: 3px 0;
+  color: #ccc;
+}
+.services {
+flex: 1;
+background: #fff;
+padding: 20px;
+border-radius: 8px;
+}
+html {
+    scroll-behavior: smooth;
+}
+.form-section {
+background: #ffffff;
+margin: 30px;
+padding: 30px;
+border-radius: 10px;
+}
+form {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+input, select, button {
+padding: 10px;
+font-size: 16px;
+}
+button {
+background: #222;
+color: white;
+border: none;
+cursor: pointer;
+}
+button:hover {
+background: #444;
+}
+
+#message {
+margin-top: 15px;
+font-weight: bold;
+color: green;
+}
+.footer-container {
+background: #111;
+color: white;
+text-align: center;
+padding: 15px;
+}

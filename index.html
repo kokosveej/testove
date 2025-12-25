@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City Cinema – Онлайн резервации</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="main-container">
+<header class="header-container" id="home">
+<h1> City Cinema</h1>
+<p>Резервирай своя час за филм бързо и лесно</p>
+</header>
+<nav class="nav-container">
+<ul>
+<li><a href="#home">Начало</a></li>
+<li><a href="#movies">Филми</a></li>
+<li><a href="#reservation">Резервация</a></li>
+</ul>
+</nav>
+<section class="content-container" id="movies">
+<article>
+<h2>Филми в момента</h2>
+<div class="movie">
+<img src="images/fast10.jpg" alt="Fast & Furious 10">
+<h3>Fast & Furious 10</h3>
+<p>Жанр: Екшън</p>
+<p>Продължителност: 141 мин</p>
+</div>
+<div class="movie">
+<img src="images/oppenheimer.jpg" alt="Oppenheimer">
+<h3>Oppenheimer</h3>
+<p>Жанр: Драма / Биография</p>
+<p>Продължителност: 180 мин</p>
+</div>
+<div class="movie">
+<img src="images/insideout2.jpg" alt="Inside Out 2">
+<h3>Inside Out 2</h3>
+<p>Жанр: Анимация</p>
+<p>Продължителност: 100 мин</p>
+</div>
+</article>
+<aside class="services">
+<h3>Предимства на киното</h3>
+<p> Модерни зали</p>
+<p> Отлично озвучаване</p>
+<p> Онлайн резервации</p>
+<p> Удобни седалки</p>
+</aside>
+</section>
+<section class="form-section" id="reservation">
+<h2>Запази билет</h2>
+<form id="reservationForm">
+<label>Име:
+<input type="text" id="name" required>
+</label>
+<label>Имейл:
+<input type="email" id="email" required>
+</label>
+<label>Филм:
+<select id="movie" required>
+<option value="">-- избери --</option>
+<option>Fast & Furious 10</option>
+<option>Oppenheimer</option>
+<option>Inside Out 2</option>
+</select>
+</label>
+<label>Дата:
+<input type="date" id="date" required>
+</label>
+<label>Час:
+<input type="time" id="time" required>
+</label>
+<label>Брой места:
+<input type="number" min="1" max="10" required>
+</label>
+<button type="submit">Резервирай</button>
+</form>
+<p id="message"></p>
+</section>
+<footer class="footer-container">
+<p>© 2025 / 2026 Курсов проект – Изработка на сайт за кино</p>
+</footer>
+</div>
+<script src="js/validation.js"></script>
+</body>
+</html>
